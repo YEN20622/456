@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>Video Background</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景影片 -->
+  <video id="bg-video" autoplay loop playsinline preload="metadata">
+    <source src="./video/bg.mp4" type="video/mp4">
+  </video>
+
+  <!-- 控制面板 -->
+  <div class="controls">
+    <button id="muteBtn">🔊</button>
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.5">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
